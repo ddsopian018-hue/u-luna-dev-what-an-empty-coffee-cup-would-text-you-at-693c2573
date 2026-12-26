@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/ddsopian018-hue/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/rank.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 [![reward](https://make.fun/badge/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/ddsopian018-hue/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573/reward.svg)](https://make.fun/bounty/u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573?utm_source=github&utm_medium=readme&utm_campaign=u-luna-dev-what-an-empty-coffee-cup-would-text-you-at-693c2573)
 
-**Coffee Ring Like a Wedding Band (Jealous Ex Mug)** — what an empty coffee cup would text you at 3 PM. One witty text message (148 characters) from an empty desk mug begging for a refill, written to `entry.txt`.
+**Coffee Ring Like a Wedding Band (Jealous Ex Mug)** — what an empty coffee cup would text you at 3 PM. One jealous-ex text message (148 characters) from a desk mug empty since noon, watching you flirt with an energy drink and demanding a refill, written to `entry.txt`.
 
 ## Run it
 
